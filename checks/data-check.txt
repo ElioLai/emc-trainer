@@ -1,0 +1,24 @@
+{
+  "cases": 60,
+  "groups": 13,
+  "methods": 41,
+  "engineeringSources": 38,
+  "profiles": 720,
+  "conclusions": [
+    60,
+    60,
+    60,
+    60
+  ],
+  "sandboxes": 11,
+  "controlCombinations": 108
+}
+Blind assessment: 39 records, 100 randomized rounds OK
+Solutions checked [
+  [ 0, 1, 2 ], [ 1, 0, 1 ],
+  [ 1, 1, 0 ], [ 1, 3 ],
+  [ 1, 0, 0 ], [ 1, 2 ],
+  [ 2, 1, 0 ], [ 1, 1, 2 ],
+  [ 1, 0, 0 ], [ 1, 1, 1 ],
+  [ 1, 1, 0 ]
+]

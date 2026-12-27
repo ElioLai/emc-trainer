@@ -1,0 +1,19 @@
+1366 [] None
+1366 0 pass
+1366 1 pass
+1366 2 pass
+1366 3 pass
+1366 4 pass
+390 [] None
+390 0 pass
+390 1 pass
+390 2 pass
+390 3 pass
+390 4 pass
+127.0.0.1 - - [27/Dec/2026 20:16:22] "GET /index.html?mode=basics HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:16:22] "GET /worker.js HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:16:22] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:16:22] "GET /icon.svg HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:16:22] "GET /manifest.webmanifest HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:16:22] "GET /%E6%95%B4%E6%94%B9%E9%80%9F%E6%9F%A5.html HTTP/1.1" 200 -
+localhost cached offline reload + no WebGL pass

@@ -1,0 +1,10 @@
+390 no WebGL offline, 11 tasks and 4 profiles passed
+1366 no WebGL offline, 11 tasks and 4 profiles passed
+storage unavailable and reduced motion passed
+127.0.0.1 - - [27/Dec/2026 20:15:38] "GET /index.html?lab=CE1 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:15:38] "GET /worker.js HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:15:38] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:15:38] "GET /icon.svg HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:15:38] "GET /manifest.webmanifest HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 20:15:38] "GET /%E6%95%B4%E6%94%B9%E9%80%9F%E6%9F%A5.html HTTP/1.1" 200 -
+PWA cached offline, practice, quiz, intro, quick reference passed

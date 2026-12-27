@@ -1,0 +1,221 @@
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #77b8ff;outline-offset:2px}
+.practice{--blue:#0768e4;--ink:#142b47;--soft:#5d738f;--line:#e2eaf3;overflow-wrap:anywhere}
+.practice header{padding:0 clamp(16px,3vw,68px);height:65px;gap:8px}
+.practice header svg{width:20px!important;height:20px!important}
+.practice button{font-weight:550;line-height:1.45}
+.practice .brand,.modes,.phaseLine,.phaseLine span,.sideEnd,.search,.segments,.chips,.deck,.source,.signal{display:flex;align-items:center}
+.practice .brand{gap:10px}
+.practice .brand svg{width:34px!important;height:34px!important}
+.practice .brand strong{letter-spacing:-.65px;font-weight:750;font-size:21px}
+.practice .modes{margin-left:3.6vw;height:100%;gap:12px}
+.practice .modes button{height:100%;border-radius:0;border-bottom:3px solid transparent;color:var(--soft);padding-top:12px}
+.practice .modes button.here{border-color:var(--blue);color:var(--blue);font-weight:680}
+.practice .kitBtn{background:#eef5ff;color:#075cc1}
+.practice main{grid-template-columns:minmax(0,1fr) clamp(398px,34vw,514px);max-width:1740px}
+.practice article{padding:22px clamp(16px,3vw,58px) 10px}
+.practice #title{gap:20px}
+.practice h1{font-size:21px;line-height:1.35}
+.practice h2{font-size:23px;letter-spacing:-.5px;margin:24px 0 10px}
+.practice #title .sub{margin-top:5px}
+.practice .directory{border:1px solid #dce6f3;box-shadow:0 1px 2px #22486b06}
+.directory svg:last-child{width:15px}
+.practice #lab{height:clamp(315px,calc(100dvh - 425px),770px);margin:0 -2vw}
+.practice .tag{background:transparent}
+.practice .tag span{font-size:14px;padding:6px 11px;border-color:#9fc9fc;box-shadow:0 3px 11px #0f508421}
+.practice .tag:hover span{color:#fff;background:var(--blue)}
+.practice .tag i:after{border-width:2px;right:-5px;top:-5px}
+#lab.running .tag i:after{animation:pulse 2.6s ease-out infinite}
+#lab.running .tag:nth-child(2) i:after{animation-delay:.8s}
+#lab.running .tag:nth-child(3) i:after{animation-delay:1.6s}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #1884ff80}65%,100%{box-shadow:0 0 0 13px transparent}}
+.practice .tools{margin:4px auto 20px;gap:5px;padding:5px 9px;box-shadow:0 3px 16px #193e691c;position:relative}
+.practice .tools .round{border-radius:40px;background:#edf5ff}
+.practice .tools .round.primary{background:var(--blue)}
+.primary svg{stroke:white}
+.practice .tools small{padding:0 15px 0 8px}
+.practice #lab.flat+.tools .tool{display:none}
+.practice .flat+.tools button:not(.tool){display:inline-flex}
+.practice .flat+.tools small{display:inline;border:none}
+.practice footer{margin-top:16px;padding:10px 0 0}
+.practice footer button{color:#405a76;padding:8px 10px}
+.practice .signal{background:#f6f9fe;border-radius:15px;padding:13px 20px;gap:22px}
+.practice .signal .row{justify-content:space-between}
+.trace{height:54px;position:relative;margin-top:6px;overflow:hidden;background-image:linear-gradient(#d8e6f7a6 1px,transparent 1px),linear-gradient(90deg,#d8e6f7a6 1px,transparent 1px);background-size:100% 50%,8.333% 100%}
+.trace svg{width:100%;height:100%;stroke:#0a75de;stroke-width:1.8}
+.trace svg path{vector-effect:non-scaling-stroke}
+.trace i{position:absolute;left:75%;top:0;height:100%;width:2px;background:#00a28c;box-shadow:0 0 8px #17bda5}
+.trace .sweeping{animation:sweep 4.5s linear infinite}
+@keyframes sweep{from{left:0}to{left:100%}}
+.readingBox{min-width:110px;border-left:1px solid #dce6f3;padding-left:18px;text-align:center}
+.readingBox>*{display:block}
+.readingBox strong{font-size:30px;color:#125cad;line-height:1.2}
+.practice aside{padding:32px clamp(18px,2.3vw,48px);min-height:calc(100dvh - 65px)}
+.practice aside p{line-height:1.75}
+.phaseLine{gap:7px}
+.phaseLine span{flex:1;gap:6px;color:#677d99;white-space:nowrap;font-size:13px;font-weight:550;padding-bottom:12px;border-bottom:3px solid #eaf0f8}
+.phaseLine .current,.phaseLine .finished{color:var(--blue);border-color:var(--blue)}
+.phaseLine em{font:600 12px/22px system-ui;background:#f0f4fa;width:22px;height:22px;border-radius:50%;text-align:center}
+.phaseLine .current em{color:white;background:var(--blue)}
+.phaseLine .finished em{background:#e5f1ff}
+.inspect{margin-top:16px}
+.practice .option,.practice .evidence{border-radius:12px;gap:13px;padding:14px 16px;min-height:56px}
+.practice .evidence:not(.open){min-height:62px}
+.practice .evidence.open{background:#f6faff;border-color:#d6e9ff;color:#165ba3}
+.practice .evidence.open em{background:#e0efff}
+.practice .evidence.open small{font-size:14px;line-height:1.6}
+.practice .evidence.focus{border-color:#73adf4}
+.practice .option:hover,.practice .evidence:hover{border-color:#81b8fa}
+.practice .full{min-height:47px}
+.practice .sideEnd{margin-top:25px;padding-top:12px;border-top:1px solid var(--line);justify-content:space-between;gap:10px}
+.practice .textLink{color:#1366bc;font-size:13px;padding:7px 4px}
+.practice .sideEnd small{font-size:12px}
+.practice .clues{margin:15px 0 0;background:#f5f8fc;border-radius:12px;font-size:14px;padding:10px 13px}
+.practice .clues p{margin:6px 0}
+.practice .clues summary{cursor:pointer;color:#315378;font-weight:550}
+.practice .good,.practice .warn{padding:14px 16px;margin:14px 0;line-height:1.7}
+.practice .summary b{color:#007665;font-size:17px}
+.practice .summary p{margin-top:8px}
+.practice .expect{margin:12px 0 0;color:#425a77;font-size:14px}
+.practice .action{padding:11px 14px;min-height:44px}
+.practice .action.sel{border-color:#7eb7fe}
+.practice .segments{flex-wrap:wrap;padding:4px;border-radius:12px;background:#eef3f9;gap:4px;margin:12px 0}
+.practice .segments button{flex:1;white-space:nowrap;background:transparent;color:#4b627b;padding:7px 10px;border-radius:8px}
+.practice .segments .sel{background:white;box-shadow:0 1px 4px #25477926;color:var(--blue)}
+.practice .tools .segments{margin:0;background:white}
+.practice .tools .segments button{font-size:13px}
+.practice .tools .segments .sel{background:#ebf5ff;box-shadow:none}
+.dataGrid{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:5px;align-items:center;text-align:center;font-size:13px;margin:8px 0 0}
+.dataGrid>*{min-width:0}
+.dataGrid>:nth-child(4n+1){text-align:left;color:#526984}
+.dataGrid button{padding:3px 0;font-size:13px}
+.dataGrid .cell{position:relative;padding:3px 0;border-radius:5px;background:#eaf1fa;overflow:hidden}
+.dataGrid .cell span{position:absolute;inset:0 auto 0 0;background:#b8d9fc}
+.dataGrid .cell:nth-last-child(-n+3) span{background:#9fe3db}
+.dataGrid .cell b{position:relative;color:#133e66;font-variant-numeric:tabular-nums}
+.dataGrid .lit{outline:1.5px solid #4a9bf2}
+.miniData{display:none}
+.practice dialog{width:min(570px,94%);max-height:89dvh;border:1px solid #eef1f7;overscroll-behavior:contain;padding:0 24px 24px}
+.practice dialog.wideModal{width:min(874px,96%)}
+.modalHead{position:sticky;z-index:2;top:0;background:white;padding:16px 0 12px;border-bottom:1px solid #ebf1f9;margin-bottom:14px}
+.practice dialog p{margin:12px 0}
+.practice dialog h3{margin:19px 0 9px}
+.practice .search{background:#f3f7fc;border:1px solid var(--line);gap:12px;border-radius:12px;padding:10px 15px}
+.search input{width:100%;border:none;outline:0;background:transparent;font:inherit}
+.search:focus-within{border-color:#5c9bed}
+.practice .chips{gap:5px;flex-wrap:wrap;margin:10px 0}
+.practice .chips button{padding:7px 11px;font-size:13px;border-radius:20px}
+.deck{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;align-items:stretch}
+.catalogRow{border:1px solid var(--line);padding:12px 13px;width:100%;text-align:left;justify-content:flex-start;gap:8px;margin:3px 0}
+.catalogRow small{display:block;font-weight:400}
+.catalogRow b{font-size:12px;min-width:48px}
+.source{align-items:flex-start;flex-direction:column;padding:12px 14px;background:#f5f9ff;border-radius:10px;font-size:14px;text-decoration:none;margin-bottom:8px;gap:2px}
+.source span{color:#2d4866}
+.source:hover{text-decoration:underline}
+.practice.max{overflow:hidden}
+.max article{position:fixed;z-index:4;inset:0;background:#fff}
+.max #lab{height:calc(100dvh - 166px)}
+.max #plot,.max footer{display:none}
+@media(min-width:901px) and (max-height:790px){.practice article{padding-top:15px}.practice #lab{height:max(295px,calc(100dvh - 392px))}.practice aside{padding-top:22px}.practice .tools{margin-bottom:14px}.practice footer{margin-top:12px;padding-top:6px}.practice.max #lab{height:calc(100dvh - 155px)}}
+@media(min-width:901px) and (min-height:690px){.practice main{align-items:start}.practice article{position:sticky;top:0}.practice aside{max-height:calc(100dvh - 65px);overflow:auto;scrollbar-width:thin;scrollbar-color:#d7e5f7 transparent}}
+@media(max-width:1080px){.practice .tools{gap:2px}.practice .tools .segments button{padding:5px 7px}.phaseLine span{font-size:12px}.practice .modes{margin-left:12px}.practice #title{gap:10px}.practice .signal{gap:14px}.practice main{grid-template-columns:minmax(0,1fr) 386px}}
+@media(max-width:900px){
+ .practice header{height:56px;padding:0 3vw;gap:4px}
+ .practice .brand{gap:5px}.practice .brand svg{width:25px!important;height:25px!important}
+ .practice .brand strong{font-size:17px}
+ .practice .modes{gap:0;margin-left:2vw}
+ .practice header button,.practice footer button{font-size:13px;gap:5px;padding:8px}
+ .practice article{padding:14px 4.5vw 3px}
+ .practice #lab{height:clamp(235px,58vw,415px);margin:0 -4vw}
+ .practice .tag span{padding:6px 8px;font-size:12px}
+ .practice .tools{margin:0 auto 11px;gap:2px;padding:4px 7px}
+ .practice .tools .segments{gap:0;padding:0}.practice .tools .segments button{padding:6px;font-size:12px}
+ .practice .signal{padding:10px 13px;gap:10px;font-size:13px}
+ .readingBox{min-width:86px;padding-left:10px}.readingBox strong{font-size:23px}
+ .trace{height:42px}.practice .signal small{font-size:11px}
+ .practice .directory{padding:7px 9px;font-size:13px;gap:4px}
+ .practice h1{font-size:17px}.practice #title .sub{font-size:12px;margin-top:2px}
+ .practice footer{margin-top:9px;padding:3px 0}
+ .practice aside{min-height:0;padding:18px 5vw 35px}
+ .practice .phaseLine span{padding-bottom:9px}
+ .practice h2{margin-top:15px;font-size:20px}
+ .practice dialog{padding:0 15px 18px}
+ .practice .deck{grid-template-columns:1fr}
+ .practice .option,.practice .evidence,.practice .evidence:not(.open){min-height:48px;padding:11px 12px}
+ .practice .evidence.open small,.practice .expect{font-size:13px}
+ .practice .miniData{display:block}
+ .practice .trialPlot{padding:10px 12px}
+ .practice .dataGrid,.practice .dataGrid button,.practice .dataGrid small{font-size:12px}
+ .practice.max #lab{height:calc(100dvh - 145px)}
+}
+@media(max-width:550px){
+ .practice header button{padding:7px 5px;font-size:12px;gap:3px}
+ .practice header svg{width:17px!important;height:17px!important}
+ .practice .brand strong{font-size:15px}
+ .practice .brand svg{width:21px!important;height:21px!important}
+ .practice .directory svg:last-child{display:none}
+ .practice .modes{margin-left:0}
+ .practice footer button{font-size:12px;padding:8px 4px}
+ .practice .tools button{padding:7px}
+ .practice .tools:has(.segments) .tool:not([data-action=reset]){display:none}
+ .practice #title .tool{padding:5px}
+ .practice .segments button{font-size:12px;padding:7px 5px}
+ .practice .chips button{padding:6px 8px;font-size:12px}
+ .intro header button{font-size:12px;padding:6px 4px;gap:3px}
+ .intro header svg{width:18px!important;height:18px!important}
+}
+@media(max-width:376px){.practice .brand svg,.practice .kitBtn svg,.intro header>svg,.intro header button svg{display:none}.practice footer button svg{width:17px}.practice h1{font-size:15px}.practice .directory span{display:none}.phaseLine span{font-size:11px}.phaseLine{gap:4px}}
+@media(prefers-reduced-motion: reduce){#lab.running .tag i:after,.trace .sweeping{animation:none}}
+
+.experiment{display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:22px}
+.apparatus{border-radius:13px;background:#f6f9fe;padding:10px 12px}
+.apparatus svg{width:100%;height:auto;fill:none;stroke:none}
+.apparatus .reading{grid-template-columns:minmax(95px,40%) 1fr 32px;font-size:13px}
+.apparatus .reading span{text-align:left;font-weight:500}
+.apparatus small{display:block;margin-top:9px}
+.adjust b{font-size:13px;color:#425675}
+.adjust .segments{margin:4px 0 10px}
+#bench .chips a{font-size:13px;margin-right:9px}
+#bench .boardtabs{gap:4px}
+.practice .boardtabs button{font-size:13px;padding:6px 10px}
+@media(max-width:900px){
+ .practice:not(.max) .trialPlot{display:none}
+ .practice .miniData{margin-top:12px;background:#f5f9ff;padding:10px;border-radius:12px}
+ .miniData .dataGrid{margin:0}
+}
+@media(max-width:690px){
+ .experiment{display:block}
+ .apparatus{padding:8px;margin-bottom:10px}
+ .apparatus svg{max-height:160px}
+ .adjust{display:grid;grid-template-columns:26% auto;align-items:center;gap:6px}
+ .adjust .segments{margin:0}
+ .practice .boardtabs button{font-size:12px;padding:5px 7px}
+}
+.proposal{margin-top:12px;border-left:3px solid #3388e4;background:#f3f8ff;padding:9px 14px;border-radius:0 10px 10px 0;font-size:14px}
+.practice .proposal p{margin:4px 0;line-height:1.65}
+@media(min-width:901px){.practice .proposal+.expect{margin-top:8px}}
+.quizProgress{display:flex;gap:4px}
+.quizProgress i{flex:1;height:5px;border-radius:3px;background:#e6eff8}
+.quizProgress .pass{background:#079f88}.quizProgress .miss{background:#df923e}
+.quizRow{font-size:13px;color:#5d738f;margin:12px 0 7px}
+.practice .quizOpt:disabled{opacity:1}
+.quizOpt.correct{border-color:#159d83;background:#effbf7;color:#0f745f}
+.quizOpt.wrong{border-color:#ed9e4c;background:#fff6e9}
+.practice dialog .clues{padding:11px 0;border-bottom:1px solid #e8eff7}.practice dialog .clues summary{cursor:pointer;font-weight:600}
+.practice dialog .proposal{margin-bottom:12px}
+@media(max-width:445px){.practice header .brand svg,.practice header .kitBtn svg{display:none}.practice header .modes{margin:0}.practice header{gap:2px;padding:0 2vw}}
+@media(max-width:365px){.practice header .brand strong{font-size:13px}.practice header button{padding:8px 4px;font-size:11px}}
+
+.apparatus .reading.target{grid-template-columns:minmax(85px,40%) 1fr 63px}
+.target .over{color:#a04c00}
+.jobTitle{font-weight:650;margin:14px 0;line-height:1.5}
+.jobTitle button{flex-shrink:0}
+.drillInfo{line-height:1.4}
+.adjust .segments:has(:disabled){background:#eff1f4}
+.adjust .segments button.sel:disabled{opacity:1;background:#dae0e9;color:#53667d;box-shadow:none}
+@media(max-width:450px){.jobTitle{font-size:14px;margin:10px 0}.jobTitle button{font-size:12px}.adjust .segments button{padding:7px 4px}}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}
+.quick button{flex-direction:column;align-items:flex-start;justify-content:flex-start;text-align:left;padding:12px 14px;background:#eff6ff}
+.quick button:hover{background:#dbebfe}.quick small{font-weight:450}
+@media(max-width:680px){.quick{grid-template-columns:1fr 1fr}}
+.practice aside [data-action=verify]{scroll-margin-bottom:12px}

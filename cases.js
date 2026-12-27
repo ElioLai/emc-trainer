@@ -1,0 +1,96 @@
+// All numbers are unitless teaching scores or counts in equal windows.
+export const cases=[
+{
+id:'RE',name:'辐射发射|Radiated emissions',title:'加了磁环，峰值真的降了吗？|Did the ferrite reduce the peak?',
+std:'CISPR 16-2-3:2016',url:25877,scope:'辐射骚扰测量方法|Radiated disturbance measurements',
+nodes:['受试设备|EUT','线束|Harness','接收机|Receiver'],
+notes:['A 连续运行，B 待机。|A running, B idle.','A 无磁环，B 有。走线与照片一致。|A bare, B with ferrite. Routing matches.','同一频点、极化与姿态，背景 12。|Same bin, polarization and pose. Background 12.'],
+metric:'峰值指数|Peak index',ab:[92,48],c:[91,61],
+q:'哪项变化让归因存疑？|What confounds the comparison?',
+a:['工作模式也变了|Mode also changed','背景解释了全部峰值|Background explains both peaks','天线极化发生变化|Polarization changed'],
+why:['背景远低于两次读数，不能解释差异。|Background was far below both readings.','两次极化相同，追查它会遗漏负载差异。|Polarization matched. This misses load changes.'],
+ret:['运行、有磁环，保持 A 的其余条件|Running with ferrite, otherwise match A','再重复一次 B|Repeat B','运行、有磁环，同时改变走线|Run with ferrite and reroute'],
+bad:['仍缺运行时有磁环的记录。|Still missing running with ferrite.','走线会改变辐射，效果又混在一起。|Routing can alter radiation too.'],
+desc:'C 与 A 同模式，仅增加磁环。重复波动约 ±3。|C matches A plus ferrite. Repeat spread about ±3.',
+out:['差异落在波动内，降幅未证实|Within spread, reduction unresolved','该模式该频点有下降迹象|Evidence of reduction here in run mode'],
+simple:'待机时，设备本来就可能更安静。|Idle operation may already be quieter.',
+physics:'负载会改变开关活动。磁环可能改变线束共模阻抗，辐射还取决于线束电流和几何。单点改善不能外推到全频段。|Load changes switching. A ferrite can alter common-mode impedance. Radiation depends on cable current and geometry. One bin cannot represent the band.',
+next:'保留布线照片，复查其他模式与频点。|Save routing photos and check other modes and bins.'
+},
+{
+id:'ESD',name:'静电放电抗扰度|Electrostatic discharge',title:'黑屏就是主机复位吗？|Did the unit reboot?',
+std:'IEC 61000-4-2:2025',url:68954,scope:'人员向设备或邻近物体放电的抗扰度|Immunity to operator discharges to equipment or nearby objects',
+nodes:['受试设备|EUT','事件点|Event','监视端|Monitor'],
+notes:['运行模式固定。内部启动计数未导出。|Run mode fixed. Boot log missing.','A 无事件，B 有事件。两段等长。|A quiet, B event. Equal windows.','远端画面中断，本机画面未同步录制。|Remote feed lost. Local screen not recorded.'],
+metric:'远端黑屏帧|Lost frames',ab:[0,14],c:[0,1],cm:'新增启动次数|New boots',
+q:'现有记录缺什么？|What is missing?',
+a:['独立的本机状态证据|Independent local status','更长的远端录像就足够|Only a longer remote clip','只需确认事件的时间|Only the event time'],
+why:['同一路视频无法区分传输中断与重启。|Same feed cannot distinguish link loss from reboot.','时间重合不能定位中断发生在哪一端。|Coincidence cannot localize the fault.'],
+ret:['同模式回放并对齐本机启动日志|Match mode and align local boot log','改成待机再看片段|Replay in idle','只看恢复后的画面|Inspect recovered screen only'],
+bad:['模式变化会改变任务状态。|Idle changes task state.','自动恢复会掩盖短暂异常。|Recovery can hide a transient.'],
+desc:'C 重现黑屏。已校验的独立启动计数见下，静默对照无新增。|C reproduces blackout. Validated boot counter below. Quiet control unchanged.',
+out:['未见重启，仍需查显示链路与功能|No reboot seen. Check display path and function','有重启记录，需复核功能影响|Boot recorded. Review functional impact'],
+simple:'远端看不见画面时，主机可能还在工作。|The host may run while the feed is dark.',
+physics:'瞬态耦合可能影响接口或复位电路。启动计数只反映重启，无法排除冻结或输出偏差。|Transient coupling may affect an interface or reset circuit. Boot counts cannot exclude freezes or output errors.',
+next:'保存时间线，核对关键输出和恢复过程。|Archive timing and review output and recovery.'
+},
+{
+id:'EFT',name:'电快速瞬变脉冲群|Fast transient bursts',title:'丢包跟着脉冲群走吗？|Do drops track bursts?',
+std:'IEC 61000-4-4:2012',url:4222,scope:'重复电快速瞬变抗扰度|Immunity to repetitive fast transients',
+nodes:['受试设备|EUT','耦合区|Coupling','日志端|Logger'],
+notes:['两轮相同负载，发送总数一致。|Load and sent counts match.','A 静默，B 脉冲群。B 的监视线移入耦合区。|A quiet, B bursts. Monitor lead moved into coupling area in B.','A、B 只统计远端缺包，未对齐源端。|Only remote losses counted, source log missing.'],
+metric:'远端缺包|Remote drops',ab:[1,18],c:[1,17],
+q:'哪处布置与基线不符？|Which setup changed?',
+a:['监视线位置变了|Monitor lead moved','负载加重|Heavier load','发送总数减少|Fewer sent'],
+why:['负载一致，调负载又引入新变量。|Matched load. Changing it adds a variable.','发送总数相同，不能解释缺包。|Equal totals cannot explain the losses.'],
+ret:['恢复 A 走线，对齐两端日志并比较静默和脉冲群|Restore A routing, sync logs, compare quiet and bursts','仅增加 B 的次数|Repeat B more often','只降低发送速率|Lower traffic only'],
+bad:['重复无法消除监视线的混杂影响。|Repeats retain the routing confound.','流量改变后，缺包数无法直接对照。|New traffic invalidates raw count comparison.'],
+desc:'C 恢复走线后有脉冲群。匹配静默组缺 1 包，两组源端均发齐。|C bursts after routing restored. Matched quiet loses 1. Both sources sent all.',
+out:['回到基线，优先复核监视线影响|Back at baseline. Review monitor routing','缺包仍多，继续分段定位链路|Loss persists. Localize along the link'],
+simple:'记录数据的线也会受扰。|The monitoring lead can pick up interference.',
+physics:'快速变化可能经寄生电容耦合至邻线。源端发送成功不能证明接收端正确解码。|Fast changes can couple capacitively to adjacent leads. A send log does not prove decoding.',
+next:'按时间戳比对两端与独立功能记录。|Compare both logs with independent function records.'
+},
+{
+id:'CE',name:'传导发射|Conducted emissions',title:'这根谱线来自样机吗？|Is this peak from the unit?',
+std:'CISPR 16-2-1:2014',url:40,scope:'传导骚扰测量方法|Conducted disturbance measurements',
+nodes:['受试设备|EUT','人工网络|AMN','接收机|Receiver'],
+notes:['A 待机，B 运行。均有供电。|A idle, B running. Both powered.','同一端口和布置，辅助电源一直工作。|Same port and layout. Auxiliary supply always on.','同频点和检波设置，缺独立背景。|Same bin and detector. No independent background.'],
+metric:'谱线指数|Line index',ab:[66,68],c:[67,9],
+q:'为什么暂不能归源？|Why is attribution premature?',
+a:['待机也可能有发射|Idle may emit','两组接收设置不同|Receiver settings differ','读数接近就证明是背景|Similar values prove background'],
+why:['两组设置相同，改设置会破坏对照。|Settings match. Changing them breaks comparison.','常开的模块也可能持续产生谱线。|Always-on modules can sustain a line.'],
+ret:['调取匹配端口与辅助状态的无样机贡献背景|Retrieve matched background excluding EUT contribution','直接减去待机指数|Subtract the idle index','更换端口再测运行|Use a different port in run mode'],
+bad:['待机不等于背景，指数也不支持这种扣除。|Idle is no blank and the index cannot be subtracted this way.','端口差异会混入结果。|Port differences confound results.'],
+desc:'C 为匹配背景，保留辅助源。重复波动约 ±3。|C matched background with auxiliary source. Spread about ±3.',
+out:['背景同量级，样机贡献难分离|Comparable background, contribution unresolved','背景低，追查两模式共用模块|Low background. Investigate shared modules'],
+simple:'待机仍可能有电路在工作。|Some circuits stay active at idle.',
+physics:'端口能看到多个源通过传导路径形成的响应。人工网络提供测量条件，不能自动识别来源。|The port sees multiple conducted sources. An artificial network defines measurement conditions but cannot identify sources.',
+next:'保存端口与背景记录，分离辅助源贡献。|Keep port and background records. Isolate auxiliary contributions.'
+},
+{
+id:'CS',name:'射频场感应的传导抗扰度|Conducted RF immunity',title:'读数漂移，输出也变了吗？|Did the output drift too?',
+std:'IEC 61000-4-6:2023',url:65586,scope:'射频场感应的传导骚扰抗扰度|Immunity to conducted disturbances induced by RF fields',
+nodes:['受试设备|EUT','耦合网络|Network','采集端|Readout'],
+notes:['相同的恒定模拟负载，设定值未变。|Fixed dummy load and setpoint.','A 静默，B 有射频事件，模式一致。|A quiet, B RF event. Same mode.','仅远端采集出现漂移记录，本机输出未知。|Only remote drift logged. Local output unknown.'],
+metric:'偏移指数|Offset index',ab:[1,23],c:[1,22],cm:'独立偏移指数|Independent offset',
+q:'哪项仍未排除？|What remains possible?',
+a:['采集链路自身受扰|Readout chain disturbed','设定值被调高|Higher setpoint','负载已更换|Load changed'],
+why:['设定记录没变，不能用它解释偏移。|Setpoint was fixed.','负载相同，换负载会引入新变量。|Load matched. Changing it adds a variable.'],
+ret:['同条件同步核对独立输出记录和静默对照|Match conditions, compare independent output and quiet control','只平滑远端数据|Smooth remote data only','只看设定值|Check only setpoint'],
+bad:['平滑会隐藏峰值，无法识别来源。|Smoothing hides peaks without identifying sources.','设定值不能代替实际输出。|Setpoint cannot stand in for output.'],
+desc:'C 重现远端偏移 23。独立通道静默偏移 1，事件时如下。|C remote offset 23 again. Independent quiet offset 1, event below.',
+out:['独立输出稳定，先查采集链路|Independent output stable. Check readout','两路同步偏移，优先核查实际输出|Both drift. Investigate actual output'],
+simple:'读数变化可能来自测量这一端。|The measurement path may drift.',
+physics:'共模射频可能经不平衡路径转换成差模信号，非线性环节可能产生低频偏移。两路一致仍需查共享路径。|Imbalance may convert common-mode RF into differential signals. Nonlinear stages can produce offsets. Check shared paths even with agreement.',
+next:'记录偏移与恢复时间，复核通道独立性。|Log offset and recovery, verify independence.'
+}]
+
+
+export const details={
+ RE:['运行|Run','待机|Idle','样机提供信号源线索，线束可能参与辐射。天线拾取场，接收机记录选定频点。|The EUT is a possible source. The harness may radiate. The antenna senses the field and the receiver logs one bin.'],
+ ESD:['静默|Quiet','事件|Event','事件点表示虚拟触发时刻。主机执行任务，监视端只提供远端画面。|Event marks a virtual trigger. The EUT runs the task. The monitor supplies remote video only.'],
+ EFT:['静默|Quiet','脉冲群|Bursts','蓝线代表业务路径，橙线代表监视路径。耦合区用来比较两次走线。|Blue marks the task path and orange the monitoring path. Compare routes near the coupling area.'],
+ CE:['待机|Idle','运行|Run','人工网络提供端口测量条件。接收机记录谱线，主机模式标识两次工况。|The artificial network defines port conditions. The receiver tracks one line across EUT states.'],
+ CS:['静默|Quiet','射频|RF','耦合网络标记射频事件路径。主机驱动虚拟负载，采集端给出观测值。|The network marks the RF event path. The EUT drives a virtual load. The readout reports measurements.']
+}
