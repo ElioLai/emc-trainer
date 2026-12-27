@@ -1,10 +1,10 @@
 # EMC Lab · 实战培训与整改工作台
 
+**[在线打开实战训练](https://eliolai.github.io/emc-trainer/)** · [按现象速查](https://eliolai.github.io/emc-trainer/%E6%95%B4%E6%94%B9%E9%80%9F%E6%9F%A5.html) · [打印版 PDF](https://eliolai.github.io/emc-trainer/EMC%E6%95%B4%E6%94%B9%E9%80%9F%E6%9F%A5.pdf)
+
 [下载 ZIP](https://github.com/ElioLai/emc-trainer/archive/refs/heads/main.zip) · [MIT 许可证](LICENSE) · [实战预览](checks/1366-start-v2.png)
 
-解压后用浏览器打开 `审阅/index.html` 即可离线学习。
-
-2026-12-27 · 本地扩展版。**[打开训练](审阅/index.html)**　[按现象速查](审阅/整改速查.html)　[20 页打印版](审阅/EMC整改速查.pdf)　[核验记录](checks/核验.md)
+[离线单文件](审阅/index.html) · [本地速查页](审阅/整改速查.html) · [20 页打印版](审阅/EMC整改速查.pdf) · [核验记录](checks/核验.md)
 
 可直接双击 `审阅/index.html`，完整训练只需要这一个文件，不用安装。建议在现代 Chrome 或 Edge 打开。速查网页可单独阅读，保留同目录下的 index.html 才能从速查跳转练习。PDF 是原创教学手册，未收录标准、说明书或第三方课程的原页。
 
@@ -53,10 +53,16 @@
 - 静态检查运行 `node verify.mjs`。浏览器测试用 Python Playwright、Pillow 与 Chrome，运行方法见[核验记录](checks/核验.md)。需要重新出打印版时运行 `python -B print_guide.py`，还需 PyMuPDF 与 Poppler。PDF 导出和页面渲染检查在本机完成。
 - 本项目无网络运行依赖。运行 [Three.js](https://github.com/mrdoob/three.js) 采用 MIT，完整许可保留于单文件。构建用 [Rolldown](https://github.com/rolldown/rolldown) MIT。仅检查和制版使用 [Playwright](https://github.com/microsoft/playwright-python) Apache-2.0、[Pillow](https://github.com/python-pillow/Pillow) MIT-CMU、[PyMuPDF](https://github.com/pymupdf/PyMuPDF) AGPL/商业双许可、[Poppler](https://poppler.freedesktop.org/) GPL 及本机 Chrome，未随包分发这些工具。原图谱只作界面和项目范围参考，不附带其源码、模型、标准资料或截图。
 
+## 在线使用与发布
+
+首次打开后可缓存训练和速查网页。PDF 请单独下载。旧页面关闭后再打开可使用新版本。
+
+更新课程后，请按上面的构建步骤重新生成 `审阅` 目录。将更新后的网页文件提交到 `main` 后，[GitHub Pages 部署流程](https://github.com/ElioLai/emc-trainer/actions/workflows/pages.yml) 会发布本站。
+
 ## 免费使用与二次开发
 
 项目原创代码、教学图示和配套文档采用 [MIT 许可证](LICENSE)。欢迎免费使用、Fork、修改和再分发。发布副本或实质性部分时，请一并保留版权和许可声明。第三方组件沿用各自许可证。引用的标准、手册、商标及外部资料归各自权利人所有。
 
 ## Quick start
 
-Investigate interference paths across 13 EMC tests and compare 60 troubleshooting scenarios using synthetic data. [Download the ZIP](https://github.com/ElioLai/emc-trainer/archive/refs/heads/main.zip), extract it and open `审阅/index.html` in a modern browser. No server or account is required. The original code and teaching materials are [MIT licensed](LICENSE). Third-party materials retain their own terms.
+[Open the interactive lab](https://eliolai.github.io/emc-trainer/). Investigate interference paths across 13 EMC tests and compare 60 troubleshooting scenarios using synthetic data. [Download the ZIP](https://github.com/ElioLai/emc-trainer/archive/refs/heads/main.zip), extract it and open `审阅/index.html` in a modern browser. No server or account is required. The original code and teaching materials are [MIT licensed](LICENSE). Third-party materials retain their own terms.
