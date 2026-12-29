@@ -1,8 +1,13 @@
 # EMC Lab · 实战培训与整改工作台
 
+> [!IMPORTANT]
+> **个人和企业内部均可免费使用。** 可以用它开展收费业务，例如检测并交付报告。未经书面授权，禁止出售原版或改版、收取下载或使用费，或将其功能打包进付费产品或服务。免费分享时请保留署名、项目链接和[完整许可](LICENSE)。
+>
+> **Free for personal and internal business use.** You may charge for your own work, such as testing and reports. Without written permission, you may not sell the original or modified versions, charge for downloads or access, or bundle their features into paid products or services. Keep attribution, the project URL and the [full license](LICENSE) when sharing for free.
+
 **[在线打开实战训练](https://eliolai.github.io/emc-trainer/)** · [按现象速查](https://eliolai.github.io/emc-trainer/%E6%95%B4%E6%94%B9%E9%80%9F%E6%9F%A5.html) · [打印版 PDF](https://eliolai.github.io/emc-trainer/EMC%E6%95%B4%E6%94%B9%E9%80%9F%E6%9F%A5.pdf)
 
-[下载 ZIP](https://github.com/ElioLai/emc-trainer/archive/refs/heads/main.zip) · [MIT 许可证](LICENSE) · [实战预览](checks/1366-start-v2.png)
+[下载 ZIP](https://github.com/ElioLai/emc-trainer/archive/refs/heads/main.zip) · [使用许可](LICENSE) · [实战预览](checks/1366-start-v2.png)
 
 [离线单文件](审阅/index.html) · [本地速查页](审阅/整改速查.html) · [20 页打印版](审阅/EMC整改速查.pdf) · [核验记录](checks/核验.md)
 
@@ -61,8 +66,8 @@
 
 ## 免费使用与二次开发
 
-项目原创代码、教学图示和配套文档采用 [MIT 许可证](LICENSE)。欢迎免费使用、Fork、修改和再分发。发布副本或实质性部分时，请一并保留版权和许可声明。第三方组件沿用各自许可证。引用的标准、手册、商标及外部资料归各自权利人所有。
+本版本的原创代码、教学图示和配套文档适用[免费使用与禁止收费分发许可协议](LICENSE)。欢迎 Fork、修改和免费分享，发布修改版时请标明改动。第三方组件沿用各自许可证。引用的标准、手册、商标及外部资料归各自权利人所有。
 
 ## Quick start
 
-[Open the interactive lab](https://eliolai.github.io/emc-trainer/). Investigate interference paths across 13 EMC tests and compare 60 troubleshooting scenarios using synthetic data. [Download the ZIP](https://github.com/ElioLai/emc-trainer/archive/refs/heads/main.zip), extract it and open `审阅/index.html` in a modern browser. No server or account is required. The original code and teaching materials are [MIT licensed](LICENSE). Third-party materials retain their own terms.
+[Open the interactive lab](https://eliolai.github.io/emc-trainer/). Investigate interference paths across 13 EMC tests and compare 60 troubleshooting scenarios using synthetic data. [Download the ZIP](https://github.com/ElioLai/emc-trainer/archive/refs/heads/main.zip), extract it and open `审阅/index.html` in a modern browser. No server or account is required. See the [terms for use and free redistribution](LICENSE). Third-party materials retain their own terms.
